@@ -71,7 +71,7 @@ The current site is a recent single-page build with good fundamentals (indexable
 
 Beats: the logo drops in → "The gold standard *in electrical service.*" rises → the panel door springs in → main breaker on → 14 circuits switch on as the labels are written → the years count to today → a ticker runs (licensed & insured, since 1968, services, 516-623-5160) at exactly 1px per frame → the mobile tab bar rises last.
 
-- Live URL: {{SITE}}
-- `og:url` and the canonical point at the preview deploy, so Facebook and LinkedIn don't re-scrape the old site. **At launch, find-and-replace `{{SITE}}` with `https://www.schernerelectric.com`** in `index.html`.
+- Live URL: https://scherner-electric.vercel.app
+- `og:url` and the canonical point at the preview deploy, so Facebook and LinkedIn don't re-scrape the old site. **At launch, find-and-replace `https://scherner-electric.vercel.app` with `https://www.schernerelectric.com`** in `index.html`.
 - `og:image` (1200×630 JPEG) and `og:video` (mp4) with full dimensions and alt text; Twitter `summary_large_image`.
 - JSON-LD `@graph`: `WebSite`, `WebPage`, `ImageObject`, `VideoObject`, `Electrician` (address, phone, email, founding year, map, six towns plus both counties in `areaServed`, all 14 services in the offer catalog linked to their existing pages, Facebook and Instagram) and `FAQPage` matching the on-page FAQ. No self-serving rating or review markup.
